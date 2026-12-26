@@ -6,9 +6,9 @@ O HandsOff OS Scraper faz isso em segundos. Você digita o nicho e o bairro, ele
 
 No meu primeiro teste, "dentista" no Batel, em Curitiba, voltaram 31 clínicas em uns 20 segundos. Oito delas sem site.
 
-![Mapa com as empresas encontradas](docs/handsoff-os-os/mapa.jpg)
+![Mapa com as empresas encontradas](docs/handsoff-os/mapa.jpg)
 
-![Painel com os números da busca](docs/handsoff-os-os/painel.png)
+![Painel com os números da busca](docs/handsoff-os/painel.png)
 
 ---
 
