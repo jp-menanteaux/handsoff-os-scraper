@@ -60,9 +60,9 @@ if (Test-Path $exe) {
 
 Write-Host ''
 Write-Host 'HandsOff OS Scraper instalado.'
-Write-Host 'Pra abrir depois: dois cliques em "Abrir Abrir HandsOff OS Scraper.cmd".'
+Write-Host 'Pra abrir depois: dois cliques em "Abrir HandsOff OS Scraper.cmd".'
 
 if (-not $NaoAbrir) {
-    Start-Process -FilePath (Join-Path $PSScriptRoot 'Abrir Abrir HandsOff OS Scraper.cmd') -WorkingDirectory $PSScriptRoot
+    Start-Process -FilePath (Join-Path $PSScriptRoot 'Abrir HandsOff OS Scraper.cmd') -WorkingDirectory $PSScriptRoot
     Write-Host 'Abrindo em http://localhost:8080 (a primeira busca baixa um navegador, uns 150 MB).'
 }
